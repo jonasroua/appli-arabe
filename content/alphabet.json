@@ -1,0 +1,224 @@
+{
+  "title_fr": "L'alphabet arabe",
+  "intro_fr": "L'arabe s'écrit de droite à gauche, comme l'hébreu. Quatre différences à connaître :\n\n1. **Les lettres s'attachent entre elles**, et leur forme change selon leur position : seule, au début, au milieu ou à la fin du mot. Bonne nouvelle : c'est surtout un petit trait qui s'ajoute ou disparaît.\n2. **Six lettres ne s'attachent jamais à la lettre qui les suit** (à leur gauche) : ا د ذ ر ز و.\n3. **Beaucoup de lettres partagent la même forme** et ne se distinguent que par leurs points (ب ت ث). Apprends-les par famille.\n4. **Les voyelles courtes ne s'écrivent en général pas**, comme un hébreu sans ניקוד.",
+  "groups": [
+    {
+      "group": 1,
+      "title_fr": "La famille ب : ا ب ت ث",
+      "unlock_after": "u1l1",
+      "letters": [
+        {
+          "id": "alif",
+          "letter": "ا",
+          "name_ar": "ألف",
+          "name_he": "אַלִף",
+          "name_lat": "alif",
+          "he_equiv": "א",
+          "sound_fr": "a long (ā), ou support d'une voyelle en début de mot",
+          "forms": {"isolated": "ا", "initial": "ا", "medial": "ـا", "final": "ـا"},
+          "joins_next": false,
+          "tip_fr": "Un simple trait vertical. Comme le א, il sert souvent de « support ». Il ne s'attache jamais à la lettre qui le suit.",
+          "examples": [
+            {"ar": "أنا", "he": "אַנַא", "fr": "moi", "item_ref": "u2l1_01"},
+            {"ar": "آه", "he": "אַאה", "fr": "oui", "item_ref": "u1l2_09"}
+          ]
+        },
+        {
+          "id": "ba",
+          "letter": "ب",
+          "name_ar": "باء",
+          "name_he": "בַּא",
+          "name_lat": "bā",
+          "he_equiv": "בּ",
+          "sound_fr": "b",
+          "forms": {"isolated": "ب", "initial": "بـ", "medial": "ـبـ", "final": "ـب"},
+          "joins_next": true,
+          "tip_fr": "Une barque avec **un point en dessous**. Au début et au milieu du mot, elle se réduit à une petite dent.",
+          "examples": [
+            {"ar": "باي", "he": "בַּאי", "fr": "salut (bye)", "item_ref": "u1l3_02"},
+            {"ar": "بيت", "he": "בֵּית", "fr": "maison (↔ בַּיִת)", "item_ref": null}
+          ]
+        },
+        {
+          "id": "ta",
+          "letter": "ت",
+          "name_ar": "تاء",
+          "name_he": "תַא",
+          "name_lat": "tā",
+          "he_equiv": "ת",
+          "sound_fr": "t",
+          "forms": {"isolated": "ت", "initial": "تـ", "medial": "ـتـ", "final": "ـت"},
+          "joins_next": true,
+          "tip_fr": "La même barque, avec **deux points au-dessus**.",
+          "examples": [
+            {"ar": "تمام", "he": "תַּמַאם", "fr": "parfait", "item_ref": "u1l1_08"},
+            {"ar": "بيت", "he": "בֵּית", "fr": "maison", "item_ref": null}
+          ]
+        },
+        {
+          "id": "tha",
+          "letter": "ث",
+          "name_ar": "ثاء",
+          "name_he": "ת'א",
+          "name_lat": "thā",
+          "he_equiv": "ת'",
+          "sound_fr": "th anglais (think). En dialecte, souvent prononcé t ou s",
+          "forms": {"isolated": "ث", "initial": "ثـ", "medial": "ـثـ", "final": "ـث"},
+          "joins_next": true,
+          "tip_fr": "La même barque, avec **trois points au-dessus**. Correspondance utile : ث arabe ↔ ש hébreu.",
+          "examples": [
+            {"ar": "تلاتة", "he": "תְלַאתֶה", "fr": "trois (↔ שָׁלוֹשׁ) ; en dialecte, souvent écrit avec ت", "item_ref": null}
+          ]
+        }
+      ]
+    },
+    {
+      "group": 2,
+      "title_fr": "La famille ج : ج ح خ",
+      "unlock_after": "u1l2",
+      "letters": [
+        {
+          "id": "jim",
+          "letter": "ج",
+          "name_ar": "جيم",
+          "name_he": "ג'ים",
+          "name_lat": "jīm",
+          "he_equiv": "ג'",
+          "sound_fr": "dj (comme dans « jean » à l'anglaise ou ג'ירפה)",
+          "forms": {"isolated": "ج", "initial": "جـ", "medial": "ـجـ", "final": "ـج"},
+          "joins_next": true,
+          "tip_fr": "Un crochet avec **un point en dessous**.",
+          "examples": [
+            {"ar": "جامعة", "he": "גַ'אמְעַה", "fr": "université", "item_ref": null}
+          ]
+        },
+        {
+          "id": "ha",
+          "letter": "ح",
+          "name_ar": "حاء",
+          "name_he": "חַא",
+          "name_lat": "ḥā",
+          "he_equiv": "ח",
+          "sound_fr": "h profond et soufflé, la gorge serrée (le ח oriental)",
+          "forms": {"isolated": "ح", "initial": "حـ", "medial": "ـحـ", "final": "ـح"},
+          "joins_next": true,
+          "tip_fr": "Le même crochet, **sans point**. Ce n'est pas le ח israélien raclé : souffle comme si tu embuais une vitre, mais du fond de la gorge.",
+          "examples": [
+            {"ar": "الحمد لله", "he": "אִלְ-חַמְדִלְלַה", "fr": "Dieu merci", "item_ref": "u1l1_07"},
+            {"ar": "منيح", "he": "מְנִיח", "fr": "bien", "item_ref": "u1l1_05"}
+          ]
+        },
+        {
+          "id": "kha",
+          "letter": "خ",
+          "name_ar": "خاء",
+          "name_he": "ח'א",
+          "name_lat": "khā",
+          "he_equiv": "ח'",
+          "sound_fr": "kh raclé, exactement le ח / כ de l'hébreu israélien",
+          "forms": {"isolated": "خ", "initial": "خـ", "medial": "ـخـ", "final": "ـخ"},
+          "joins_next": true,
+          "tip_fr": "Le même crochet, avec **un point au-dessus**. Celui-là, tu sais déjà le prononcer !",
+          "examples": [
+            {"ar": "صباح الخير", "he": "צַבַּאח אִלְ-ח'ֵיר", "fr": "bonjour", "item_ref": "u1l2_01"}
+          ]
+        }
+      ]
+    },
+    {
+      "group": 3,
+      "title_fr": "Les lettres qui ne s'attachent pas : د ذ ر ز و",
+      "unlock_after": "u1l3",
+      "letters": [
+        {
+          "id": "dal",
+          "letter": "د",
+          "name_ar": "دال",
+          "name_he": "דַאל",
+          "name_lat": "dāl",
+          "he_equiv": "ד",
+          "sound_fr": "d",
+          "forms": {"isolated": "د", "initial": "د", "medial": "ـد", "final": "ـد"},
+          "joins_next": false,
+          "tip_fr": "Un petit angle. Il ne s'attache jamais à la lettre qui le suit.",
+          "examples": [
+            {"ar": "بدرس", "he": "בַּדְרֻס", "fr": "j'étudie", "item_ref": "u2l3_03"}
+          ]
+        },
+        {
+          "id": "dhal",
+          "letter": "ذ",
+          "name_ar": "ذال",
+          "name_he": "ד'אל",
+          "name_lat": "dhāl",
+          "he_equiv": "ד'",
+          "sound_fr": "th anglais doux (this). En dialecte, souvent d ou z",
+          "forms": {"isolated": "ذ", "initial": "ذ", "medial": "ـذ", "final": "ـذ"},
+          "joins_next": false,
+          "tip_fr": "Le même angle, **avec un point au-dessus**. Correspondance utile : ذ arabe ↔ ז hébreu.",
+          "examples": [
+            {"ar": "دهب", "he": "דַהַבּ", "fr": "or (↔ זָהָב) ; en dialecte, souvent prononcé et écrit avec د", "item_ref": null}
+          ]
+        },
+        {
+          "id": "ra",
+          "letter": "ر",
+          "name_ar": "راء",
+          "name_he": "רַא",
+          "name_lat": "rā",
+          "he_equiv": "ר",
+          "sound_fr": "r roulé (comme en espagnol)",
+          "forms": {"isolated": "ر", "initial": "ر", "medial": "ـر", "final": "ـر"},
+          "joins_next": false,
+          "tip_fr": "Une petite virgule qui descend sous la ligne.",
+          "examples": [
+            {"ar": "مرحبا", "he": "מַרְחַבָּא", "fr": "salut", "item_ref": "u1l1_01"},
+            {"ar": "عربي", "he": "עַרַבִּי", "fr": "arabe", "item_ref": "u2l3_05"}
+          ]
+        },
+        {
+          "id": "zay",
+          "letter": "ز",
+          "name_ar": "زاي",
+          "name_he": "זַאי",
+          "name_lat": "zāy",
+          "he_equiv": "ז",
+          "sound_fr": "z",
+          "forms": {"isolated": "ز", "initial": "ز", "medial": "ـز", "final": "ـز"},
+          "joins_next": false,
+          "tip_fr": "La même virgule, **avec un point au-dessus**.",
+          "examples": [
+            {"ar": "زيت", "he": "זֵית", "fr": "huile (↔ זַיִת, l'olive)", "item_ref": null}
+          ]
+        },
+        {
+          "id": "waw",
+          "letter": "و",
+          "name_ar": "واو",
+          "name_he": "וַאו",
+          "name_lat": "wāw",
+          "he_equiv": "ו",
+          "sound_fr": "w, ou voyelle u / o",
+          "forms": {"isolated": "و", "initial": "و", "medial": "ـو", "final": "ـو"},
+          "joins_next": false,
+          "tip_fr": "Une petite boucle avec une queue. Comme le ו, c'est à la fois une consonne et une voyelle.",
+          "examples": [
+            {"ar": "وين", "he": "וֵין", "fr": "où", "item_ref": null},
+            {"ar": "شو", "he": "שוּ", "fr": "quoi", "item_ref": "u2l1_06"}
+          ]
+        }
+      ]
+    }
+  ],
+  "exercise_types": [
+    {"code": "letter_sound", "fr": "Lettre affichée → choisir le son (parmi 4)"},
+    {"code": "sound_letter", "fr": "Son entendu → choisir la lettre"},
+    {"code": "letter_he", "fr": "Lettre arabe → choisir l'équivalent hébreu"},
+    {"code": "find_in_word", "fr": "Mot affiché (issu des leçons) → toucher la lettre demandée dans le mot"},
+    {"code": "dots", "fr": "Forme de base affichée → choisir le bon nombre et la bonne position de points"},
+    {"code": "joins", "fr": "Cette lettre s'attache-t-elle à la suivante ? Oui / Non"}
+  ],
+  "next_groups_planned": [
+    "س ش", "ص ض", "ط ظ", "ع غ", "ف ق", "ك ل", "م ن", "ه ة", "ي ى", "ء (hamza)"
+  ]
+}

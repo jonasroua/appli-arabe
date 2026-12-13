@@ -1,0 +1,925 @@
+{
+  "unit": 1,
+  "title_fr": "Salutations",
+  "title_ar": "مرحبا!",
+  "title_he": "מַרְחַבָּא!",
+  "description_fr": "Dire bonjour, demander comment ça va, remercier et dire au revoir, comme on le fait vraiment dans la rue.",
+  "lessons": [
+    {
+      "id": "u1l1",
+      "title_fr": "Salut, ça va ?",
+      "goal_fr": "Dire bonjour, demander comment ça va (à un homme et à une femme) et répondre.",
+      "items": [
+        {
+          "id": "u1l1_01",
+          "ar": "مرحبا",
+          "ar_tts": "مَرْحَبا",
+          "he": "מַרְחַבָּא",
+          "lat": "marḥaba",
+          "fr": "Salut ! / Bonjour !",
+          "gender": null,
+          "speaker": null,
+          "note_fr": "La salutation la plus courante, à toute heure et avec tout le monde.",
+          "tokens": [
+            {
+              "ar": "مرحبا",
+              "he": "מַרְחַבָּא",
+              "fr": "salut"
+            }
+          ]
+        },
+        {
+          "id": "u1l1_02",
+          "ar": "أهلين",
+          "ar_tts": "أَهْلِين",
+          "he": "אַהְלֵין",
+          "lat": "ahlēn",
+          "fr": "Salut ! (réponse)",
+          "gender": null,
+          "speaker": null,
+          "note_fr": "La réponse classique à « מַרְחַבָּא ». Tu entendras aussi « אַהְלַן » (ahlan), qui sert aussi à dire bonjour.",
+          "tokens": [
+            {
+              "ar": "أهلين",
+              "he": "אַהְלֵין",
+              "fr": "salut (réponse)"
+            }
+          ]
+        },
+        {
+          "id": "u1l1_03",
+          "ar": "كيفك؟",
+          "ar_tts": "كِيفَك؟",
+          "he": "כִּיפַכּ?",
+          "lat": "kīfak?",
+          "fr": "Comment tu vas ? (à un homme)",
+          "literal_fr": "comment-toi ?",
+          "gender": "m",
+          "speaker": null,
+          "pair": "u1l1_04",
+          "note_fr": "« כִּיף » = comment, « ־ַכּ » = toi (homme).",
+          "tokens": [
+            {
+              "ar": "كيفك؟",
+              "he": "כִּיפַכּ?",
+              "fr": "comment tu vas ? (m)"
+            }
+          ]
+        },
+        {
+          "id": "u1l1_04",
+          "ar": "كيفك؟",
+          "ar_tts": "كِيفِك؟",
+          "he": "כִּיפִכּ?",
+          "lat": "kīfik?",
+          "fr": "Comment tu vas ? (à une femme)",
+          "literal_fr": "comment-toi ?",
+          "gender": "f",
+          "speaker": null,
+          "pair": "u1l1_03",
+          "note_fr": "Même écriture arabe que pour un homme : seule la voyelle change (־ַכּ → ־ִכּ). C'est la translittération hébraïque qui te montre la différence.",
+          "tokens": [
+            {
+              "ar": "كيفك؟",
+              "he": "כִּיפִכּ?",
+              "fr": "comment tu vas ? (f)"
+            }
+          ]
+        },
+        {
+          "id": "u1l1_05",
+          "ar": "منيح",
+          "ar_tts": "مْنِيح",
+          "he": "מְנִיח",
+          "lat": "mnīḥ",
+          "fr": "Bien (dit par un homme)",
+          "gender": null,
+          "speaker": "m",
+          "pair": "u1l1_06",
+          "note_fr": "Attention au ח : c'est le ח guttural « oriental », du fond de la gorge, pas le ח israélien moderne.",
+          "tokens": [
+            {
+              "ar": "منيح",
+              "he": "מְנִיח",
+              "fr": "bien (m)"
+            }
+          ]
+        },
+        {
+          "id": "u1l1_06",
+          "ar": "منيحة",
+          "ar_tts": "مْنِيحَة",
+          "he": "מְנִיחַה",
+          "lat": "mnīḥa",
+          "fr": "Bien (dit par une femme)",
+          "gender": null,
+          "speaker": "f",
+          "pair": "u1l1_05",
+          "note_fr": "Le féminin ajoute ־ַה, exactement comme טוֹב → טוֹבָה.",
+          "tokens": [
+            {
+              "ar": "منيحة",
+              "he": "מְנִיחַה",
+              "fr": "bien (f)"
+            }
+          ]
+        },
+        {
+          "id": "u1l1_07",
+          "ar": "الحمد لله",
+          "ar_tts": "اِلْحَمْدِ لِلّه",
+          "he": "אִלְ-חַמְדִלְלַה",
+          "lat": "il-ḥamdu lillāh",
+          "fr": "Dieu merci (= ça va bien)",
+          "literal_fr": "la louange à Dieu",
+          "gender": null,
+          "speaker": null,
+          "hebrew_link": "Même racine ח-מ-ד que חֶמְדָּה / נֶחְמָד, mais le sens est différent : en arabe, la racine veut dire « louer ».",
+          "note_fr": "Réponse réflexe à « כִּיפַכּ? », même chez les gens pas religieux. On l'enchaîne souvent avec « מְנִיח ».",
+          "tokens": [
+            {
+              "ar": "الحمد",
+              "he": "אִלְ-חַמְד",
+              "fr": "la louange"
+            },
+            {
+              "ar": "لله",
+              "he": "לִלַּה",
+              "fr": "à Dieu"
+            }
+          ]
+        },
+        {
+          "id": "u1l1_08",
+          "ar": "تمام",
+          "ar_tts": "تَمام",
+          "he": "תַּמַאם",
+          "lat": "tamām",
+          "fr": "Ça va / Parfait",
+          "gender": null,
+          "speaker": null,
+          "hebrew_link": "Même racine ת-מ-ם que תָּם, תָּמִים, שְׁלֵמוּת : « complet, entier ».",
+          "note_fr": "Ça s'utilise comme « tout va bien », « parfait » ou « OK ».",
+          "tokens": [
+            {
+              "ar": "تمام",
+              "he": "תַּמַאם",
+              "fr": "parfait / ça va"
+            }
+          ]
+        },
+        {
+          "id": "u1l1_09",
+          "ar": "وإنت؟",
+          "ar_tts": "وِإِنْتِه؟",
+          "he": "וְאִנְתֶ?",
+          "lat": "w-inte?",
+          "fr": "Et toi ? (à un homme)",
+          "gender": "m",
+          "speaker": null,
+          "pair": "u1l1_10",
+          "hebrew_link": "« ו » = « et », collé au mot comme en hébreu. « אִנְתֶ » ressemble à אַתָּה (même origine sémitique).",
+          "tokens": [
+            {
+              "ar": "وإنت؟",
+              "he": "וְאִנְתֶ?",
+              "fr": "et toi ? (m)"
+            }
+          ]
+        },
+        {
+          "id": "u1l1_10",
+          "ar": "وإنتِ؟",
+          "ar_tts": "وِإِنْتِي؟",
+          "he": "וְאִנְתִי?",
+          "lat": "w-inti?",
+          "fr": "Et toi ? (à une femme)",
+          "gender": "f",
+          "speaker": null,
+          "pair": "u1l1_09",
+          "hebrew_link": "« אִנְתִי » ressemble à אַתְּ.",
+          "tokens": [
+            {
+              "ar": "وإنتِ؟",
+              "he": "וְאִנְתִי?",
+              "fr": "et toi ? (f)"
+            }
+          ]
+        }
+      ],
+      "grammar_note": {
+        "title_fr": "Parler à un homme ou à une femme",
+        "body_fr": "En arabe comme en hébreu, on ne dit pas la même chose à un homme et à une femme.\n\n- **Toi** collé à la fin d'un mot : **־ַכּ** (homme) / **־ִכּ** (femme). C'est l'équivalent de שְׁלוֹמְךָ / שְׁלוֹמֵךְ.\n  - כִּיפַכּ? → à un homme\n  - כִּיפִכּ? → à une femme\n- **Le féminin** d'un adjectif : on ajoute **־ַה / ־ֶה**, comme טוֹב → טוֹבָה.\n  - מְנִיח → מְנִיחַה\n\nAstuce : l'écriture arabe ne note souvent pas cette voyelle. C'est la translittération hébraïque (et l'audio) qui te dit laquelle prononcer.",
+        "after_item": "u1l1_04"
+      },
+      "dialogue": {
+        "title_fr": "Deux amis se croisent",
+        "lines": [
+          {
+            "id": "u1l1_d1",
+            "speaker": "A",
+            "voice": "m",
+            "ar": "مرحبا!",
+            "ar_tts": "مَرْحَبا!",
+            "he": "מַרְחַבָּא!",
+            "lat": "marḥaba!",
+            "fr": "Salut !"
+          },
+          {
+            "id": "u1l1_d2",
+            "speaker": "B",
+            "voice": "m",
+            "ar": "أهلين! كيفك؟",
+            "ar_tts": "أَهْلِين! كِيفَك؟",
+            "he": "אַהְלֵין! כִּיפַכּ?",
+            "lat": "ahlēn! kīfak?",
+            "fr": "Salut ! Comment tu vas ?"
+          },
+          {
+            "id": "u1l1_d3",
+            "speaker": "A",
+            "voice": "m",
+            "ar": "منيح، الحمد لله. وإنت؟",
+            "ar_tts": "مْنِيح، اِلْحَمْدِ لِلّه. وِإِنْتِه؟",
+            "he": "מְנִיח, אִלְ-חַמְדִלְלַה. וְאִנְתֶ?",
+            "lat": "mnīḥ, il-ḥamdu lillāh. w-inte?",
+            "fr": "Bien, Dieu merci. Et toi ?"
+          },
+          {
+            "id": "u1l1_d4",
+            "speaker": "B",
+            "voice": "m",
+            "ar": "تمام.",
+            "ar_tts": "تَمام.",
+            "he": "תַּמַאם.",
+            "lat": "tamām.",
+            "fr": "Ça va, parfait."
+          }
+        ]
+      },
+      "exercises": {
+        "build": [
+          {
+            "fr": "Bien, Dieu merci. Et toi ? (à un homme)",
+            "answer_tokens": [
+              "منيح",
+              "الحمد",
+              "لله",
+              "وإنت؟"
+            ],
+            "extra_tokens": [
+              "منيحة",
+              "وإنتِ؟"
+            ]
+          },
+          {
+            "fr": "Salut ! Comment tu vas ? (à une femme)",
+            "answer_tokens": [
+              "مرحبا",
+              "كيفك؟"
+            ],
+            "answer_he": "מַרְחַבָּא כִּיפִכּ?",
+            "extra_tokens": [
+              "أهلين",
+              "تمام"
+            ]
+          }
+        ]
+      },
+      "shadowing": [
+        "u1l1_03",
+        "u1l1_05",
+        "u1l1_07",
+        "u1l1_09"
+      ],
+      "suggest_alphabet_group": 1
+    },
+    {
+      "id": "u1l2",
+      "title_fr": "Matin, soir et politesse",
+      "goal_fr": "Dire bonjour le matin et bonsoir, remercier, dire oui/non et « s'il te plaît ».",
+      "items": [
+        {
+          "id": "u1l2_01",
+          "ar": "صباح الخير",
+          "ar_tts": "صَباح اِلْخِير",
+          "he": "צַבַּאח אִלְ-ח'ֵיר",
+          "lat": "ṣabāḥ il-khēr",
+          "fr": "Bonjour (le matin)",
+          "literal_fr": "matin du bien",
+          "gender": null,
+          "speaker": null,
+          "note_fr": "צ ici = ص, un « s » emphatique, la langue bien en arrière. Ce n'est pas le « ts » de l'hébreu !",
+          "tokens": [
+            {
+              "ar": "صباح",
+              "he": "צַבַּאח",
+              "fr": "matin"
+            },
+            {
+              "ar": "الخير",
+              "he": "אִלְ-ח'ֵיר",
+              "fr": "le bien"
+            }
+          ]
+        },
+        {
+          "id": "u1l2_02",
+          "ar": "صباح النور",
+          "ar_tts": "صَباح اِنّور",
+          "he": "צַבַּאח אִנְ-נוּר",
+          "lat": "ṣabāḥ in-nūr",
+          "fr": "Bonjour (réponse du matin)",
+          "literal_fr": "matin de la lumière",
+          "gender": null,
+          "speaker": null,
+          "hebrew_link": "נוּר = lumière, la même racine que נֵר et נוּרָה.",
+          "note_fr": "On répond toujours à « צַבַּאח אִלְ-ח'ֵיר » par cette formule.",
+          "tokens": [
+            {
+              "ar": "صباح",
+              "he": "צַבַּאח",
+              "fr": "matin"
+            },
+            {
+              "ar": "النور",
+              "he": "אִנְ-נוּר",
+              "fr": "la lumière"
+            }
+          ]
+        },
+        {
+          "id": "u1l2_03",
+          "ar": "مسا الخير",
+          "ar_tts": "مَسا اِلْخِير",
+          "he": "מַסַא אִלְ-ח'ֵיר",
+          "lat": "masa l-khēr",
+          "fr": "Bonsoir",
+          "literal_fr": "soir du bien",
+          "gender": null,
+          "speaker": null,
+          "note_fr": "À partir de l'après-midi.",
+          "tokens": [
+            {
+              "ar": "مسا",
+              "he": "מַסַא",
+              "fr": "soir"
+            },
+            {
+              "ar": "الخير",
+              "he": "אִלְ-ח'ֵיר",
+              "fr": "le bien"
+            }
+          ]
+        },
+        {
+          "id": "u1l2_04",
+          "ar": "مسا النور",
+          "ar_tts": "مَسا اِنّور",
+          "he": "מַסַא אִנְ-נוּר",
+          "lat": "masa n-nūr",
+          "fr": "Bonsoir (réponse)",
+          "literal_fr": "soir de la lumière",
+          "gender": null,
+          "speaker": null,
+          "tokens": [
+            {
+              "ar": "مسا",
+              "he": "מַסַא",
+              "fr": "soir"
+            },
+            {
+              "ar": "النور",
+              "he": "אִנְ-נוּר",
+              "fr": "la lumière"
+            }
+          ]
+        },
+        {
+          "id": "u1l2_05",
+          "ar": "شكرا",
+          "ar_tts": "شُكْرًا",
+          "he": "שֻׁכְּרַן",
+          "lat": "shukran",
+          "fr": "Merci",
+          "gender": null,
+          "speaker": null,
+          "tokens": [
+            {
+              "ar": "شكرا",
+              "he": "שֻׁכְּרַן",
+              "fr": "merci"
+            }
+          ]
+        },
+        {
+          "id": "u1l2_06",
+          "ar": "يسلمو",
+          "ar_tts": "يِسْلَمُو",
+          "he": "יִסְלַמוּ",
+          "lat": "yislamu",
+          "fr": "Merci (très courant au quotidien)",
+          "literal_fr": "qu'elles (tes mains) soient préservées",
+          "gender": null,
+          "speaker": null,
+          "hebrew_link": "La racine ס-ל-מ correspond à ש-ל-מ, celle de שָׁלוֹם et שָׁלֵם.",
+          "note_fr": "Plus chaleureux et plus « dialecte » que שֻׁכְּרַן. On l'entend partout.",
+          "tokens": [
+            {
+              "ar": "يسلمو",
+              "he": "יִסְלַמוּ",
+              "fr": "merci"
+            }
+          ]
+        },
+        {
+          "id": "u1l2_07",
+          "ar": "لو سمحت",
+          "ar_tts": "لَو سَمَحِت",
+          "he": "לַוְ סַמַחְת",
+          "lat": "law samaḥt",
+          "fr": "S'il te plaît / Excuse-moi (à un homme)",
+          "gender": "m",
+          "speaker": null,
+          "pair": "u1l2_08",
+          "note_fr": "Pour demander quelque chose ou interpeller quelqu'un poliment.",
+          "tokens": [
+            {
+              "ar": "لو",
+              "he": "לַוְ",
+              "fr": "si"
+            },
+            {
+              "ar": "سمحت",
+              "he": "סַמַחְת",
+              "fr": "tu permets (m)"
+            }
+          ]
+        },
+        {
+          "id": "u1l2_08",
+          "ar": "لو سمحتِ",
+          "ar_tts": "لَو سَمَحْتِي",
+          "he": "לַוְ סַמַחְתִי",
+          "lat": "law samaḥti",
+          "fr": "S'il te plaît / Excuse-moi (à une femme)",
+          "gender": "f",
+          "speaker": null,
+          "pair": "u1l2_07",
+          "tokens": [
+            {
+              "ar": "لو",
+              "he": "לַוְ",
+              "fr": "si"
+            },
+            {
+              "ar": "سمحتِ",
+              "he": "סַמַחְתִי",
+              "fr": "tu permets (f)"
+            }
+          ]
+        },
+        {
+          "id": "u1l2_09",
+          "ar": "آه",
+          "ar_tts": "آه",
+          "he": "אַאה",
+          "lat": "āh",
+          "fr": "Oui",
+          "gender": null,
+          "speaker": null,
+          "note_fr": "On entend aussi « אַיְוַא » (aywa), qui veut dire la même chose.",
+          "tokens": [
+            {
+              "ar": "آه",
+              "he": "אַאה",
+              "fr": "oui"
+            }
+          ]
+        },
+        {
+          "id": "u1l2_10",
+          "ar": "لأ",
+          "ar_tts": "لَأ",
+          "he": "לַאְ",
+          "lat": "laʔ",
+          "fr": "Non",
+          "gender": null,
+          "speaker": null,
+          "hebrew_link": "Proche de לֹא.",
+          "note_fr": "Le mot se termine par un petit coup de glotte, net et sec.",
+          "tokens": [
+            {
+              "ar": "لأ",
+              "he": "לַאְ",
+              "fr": "non"
+            }
+          ]
+        }
+      ],
+      "grammar_note": {
+        "title_fr": "L'article « le / la » : אִלְ־",
+        "body_fr": "L'article défini arabe s'écrit **ال** et se prononce **אִלְ־** (il-). Il est invariable, comme ה־ en hébreu.\n\n- **ח'ֵיר** = bien → **אִלְ-ח'ֵיר** = le bien\n\n**Le piège :** devant certaines lettres (les « lettres solaires » : ת, ד, ר, ז, ס, ש, צ, ט, נ, ל…), le **ל** disparaît et la consonne suivante est doublée.\n\n- **נוּר** = lumière → **אִנְ-נוּר** (pas « אִלְ-נוּר »)\n- **סַלַאמֶה** = paix → **אִסְּ-סַלַאמֶה**\n\nL'écriture arabe garde le ل (النور), mais on ne le prononce pas. Fie-toi à l'audio et à la translittération.",
+        "after_item": "u1l2_02"
+      },
+      "dialogue": {
+        "title_fr": "Le matin, au café",
+        "lines": [
+          {
+            "id": "u1l2_d1",
+            "speaker": "A",
+            "voice": "m",
+            "ar": "صباح الخير!",
+            "ar_tts": "صَباح اِلْخِير!",
+            "he": "צַבַּאח אִלְ-ח'ֵיר!",
+            "lat": "ṣabāḥ il-khēr!",
+            "fr": "Bonjour !"
+          },
+          {
+            "id": "u1l2_d2",
+            "speaker": "B",
+            "voice": "f",
+            "ar": "صباح النور! كيفك؟",
+            "ar_tts": "صَباح اِنّور! كِيفَك؟",
+            "he": "צַבַּאח אִנְ-נוּר! כִּיפַכּ?",
+            "lat": "ṣabāḥ in-nūr! kīfak?",
+            "fr": "Bonjour ! Comment tu vas ?"
+          },
+          {
+            "id": "u1l2_d3",
+            "speaker": "A",
+            "voice": "m",
+            "ar": "منيح، الحمد لله. وإنتِ؟",
+            "ar_tts": "مْنِيح، اِلْحَمْدِ لِلّه. وِإِنْتِي؟",
+            "he": "מְנִיח, אִלְ-חַמְדִלְלַה. וְאִנְתִי?",
+            "lat": "mnīḥ, il-ḥamdu lillāh. w-inti?",
+            "fr": "Bien, Dieu merci. Et toi ?"
+          },
+          {
+            "id": "u1l2_d4",
+            "speaker": "B",
+            "voice": "f",
+            "ar": "تمام، يسلمو.",
+            "ar_tts": "تَمام، يِسْلَمُو.",
+            "he": "תַּמַאם, יִסְלַמוּ.",
+            "lat": "tamām, yislamu.",
+            "fr": "Ça va, merci."
+          }
+        ]
+      },
+      "exercises": {
+        "build": [
+          {
+            "fr": "Bonsoir ! Comment tu vas ? (à une femme)",
+            "answer_tokens": [
+              "مسا",
+              "الخير",
+              "كيفك؟"
+            ],
+            "answer_he": "מַסַא אִלְ-ח'ֵיר כִּיפִכּ?",
+            "extra_tokens": [
+              "النور",
+              "صباح"
+            ]
+          },
+          {
+            "fr": "Non, merci",
+            "answer_tokens": [
+              "لأ",
+              "شكرا"
+            ],
+            "extra_tokens": [
+              "آه",
+              "لو"
+            ]
+          }
+        ]
+      },
+      "shadowing": [
+        "u1l2_01",
+        "u1l2_03",
+        "u1l2_06",
+        "u1l2_07"
+      ],
+      "suggest_alphabet_group": 2
+    },
+    {
+      "id": "u1l3",
+      "title_fr": "Au revoir et formules utiles",
+      "goal_fr": "Dire au revoir, s'excuser, souhaiter bon courage et bonne nuit, et connaître les réponses toutes faites.",
+      "items": [
+        {
+          "id": "u1l3_01",
+          "ar": "مع السلامة",
+          "ar_tts": "مَعِ اِسّلامِة",
+          "he": "מַע אִסְּ-סַלַאמֶה",
+          "lat": "maʕ is-salāme",
+          "fr": "Au revoir",
+          "literal_fr": "avec la paix",
+          "gender": null,
+          "speaker": null,
+          "hebrew_link": "סַלַאמֶה ↔ שָׁלוֹם (racine ש-ל-מ). Et מַע = « avec », comme עִם.",
+          "note_fr": "Le ע est guttural, du fond de la gorge.",
+          "tokens": [
+            {
+              "ar": "مع",
+              "he": "מַע",
+              "fr": "avec"
+            },
+            {
+              "ar": "السلامة",
+              "he": "אִסְּ-סַלַאמֶה",
+              "fr": "la paix"
+            }
+          ]
+        },
+        {
+          "id": "u1l3_02",
+          "ar": "يلا باي",
+          "ar_tts": "يَلّا باي",
+          "he": "יַאלְלַה בַּאי",
+          "lat": "yalla bāy",
+          "fr": "Allez, salut ! (pour partir)",
+          "gender": null,
+          "speaker": null,
+          "hebrew_link": "Tu connais déjà « יאללה » : l'hébreu israélien l'a emprunté à l'arabe.",
+          "note_fr": "Très courant et décontracté. « יַאלְלַה » seul = « allez ! / on y va ! ».",
+          "tokens": [
+            {
+              "ar": "يلا",
+              "he": "יַאלְלַה",
+              "fr": "allez"
+            },
+            {
+              "ar": "باي",
+              "he": "בַּאי",
+              "fr": "salut (bye)"
+            }
+          ]
+        },
+        {
+          "id": "u1l3_03",
+          "ar": "عفوا",
+          "ar_tts": "عَفْوًا",
+          "he": "עַפְוַן",
+          "lat": "ʕafwan",
+          "fr": "De rien / Pardon ?",
+          "gender": null,
+          "speaker": null,
+          "note_fr": "Ça sert à répondre à « merci », ou à faire répéter quelqu'un (« pardon ? »).",
+          "tokens": [
+            {
+              "ar": "عفوا",
+              "he": "עַפְוַן",
+              "fr": "de rien"
+            }
+          ]
+        },
+        {
+          "id": "u1l3_04",
+          "ar": "آسف",
+          "ar_tts": "آسِف",
+          "he": "אַאסֵף",
+          "lat": "āsef",
+          "fr": "Pardon / Désolé (dit par un homme)",
+          "gender": null,
+          "speaker": "m",
+          "pair": "u1l3_05",
+          "tokens": [
+            {
+              "ar": "آسف",
+              "he": "אַאסֵף",
+              "fr": "désolé"
+            }
+          ]
+        },
+        {
+          "id": "u1l3_05",
+          "ar": "آسفة",
+          "ar_tts": "آسْفِة",
+          "he": "אַאסְפֶה",
+          "lat": "āsfe",
+          "fr": "Pardon / Désolée (dit par une femme)",
+          "gender": null,
+          "speaker": "f",
+          "pair": "u1l3_04",
+          "tokens": [
+            {
+              "ar": "آسفة",
+              "he": "אַאסְפֶה",
+              "fr": "désolée"
+            }
+          ]
+        },
+        {
+          "id": "u1l3_06",
+          "ar": "يعطيك العافية",
+          "ar_tts": "يَعْطِيك اِلْعافْيِة",
+          "he": "יַעְטִיכּ אִלְ-עַאפְיֶה",
+          "lat": "yaʕṭīk il-ʕāfye",
+          "fr": "Bon courage ! / Merci pour ton travail",
+          "literal_fr": "(qu'Il) te donne la santé",
+          "gender": null,
+          "speaker": null,
+          "note_fr": "À dire à quelqu'un qui travaille : chauffeur de taxi, vendeur, serveur… Ultra courant et très apprécié.",
+          "tokens": [
+            {
+              "ar": "يعطيك",
+              "he": "יַעְטִיכּ",
+              "fr": "(qu'il) te donne"
+            },
+            {
+              "ar": "العافية",
+              "he": "אִלְ-עַאפְיֶה",
+              "fr": "la santé"
+            }
+          ]
+        },
+        {
+          "id": "u1l3_07",
+          "ar": "الله يعافيك",
+          "ar_tts": "اَللّه يْعافِيك",
+          "he": "אַלְלַה יְעַאפִיכּ",
+          "lat": "alla yʕāfīk",
+          "fr": "Merci ! (réponse à « bon courage »)",
+          "literal_fr": "que Dieu te donne la santé",
+          "gender": null,
+          "speaker": null,
+          "tokens": [
+            {
+              "ar": "الله",
+              "he": "אַלְלַה",
+              "fr": "Dieu"
+            },
+            {
+              "ar": "يعافيك",
+              "he": "יְעַאפִיכּ",
+              "fr": "(qu'il) te garde en santé"
+            }
+          ]
+        },
+        {
+          "id": "u1l3_08",
+          "ar": "إن شاء الله",
+          "ar_tts": "إِنْشالله",
+          "he": "אִנְשַאלְלַה",
+          "lat": "inshalla",
+          "fr": "Si Dieu le veut / J'espère",
+          "gender": null,
+          "speaker": null,
+          "hebrew_link": "Tu l'entends sûrement déjà en hébreu israélien : c'est le même mot, emprunté à l'arabe.",
+          "note_fr": "On le dit pour tout ce qui concerne le futur : « à demain, אִנְשַאלְלַה ».",
+          "tokens": [
+            {
+              "ar": "إن شاء الله",
+              "he": "אִנְשַאלְלַה",
+              "fr": "si Dieu veut"
+            }
+          ]
+        },
+        {
+          "id": "u1l3_09",
+          "ar": "تصبح على خير",
+          "ar_tts": "تِصْبَح عَلى خِير",
+          "he": "תִצְבַּח עַלַא ח'ֵיר",
+          "lat": "tiṣbaḥ ʕala khēr",
+          "fr": "Bonne nuit (à un homme)",
+          "literal_fr": "(que) tu te réveilles sur du bien",
+          "gender": "m",
+          "speaker": null,
+          "pair": "u1l3_10",
+          "note_fr": "Réponse : « וְאִנְתֶ מִן אַהְלוֹ » (et toi aussi).",
+          "tokens": [
+            {
+              "ar": "تصبح",
+              "he": "תִצְבַּח",
+              "fr": "tu te réveilles (m)"
+            },
+            {
+              "ar": "على",
+              "he": "עַלַא",
+              "fr": "sur"
+            },
+            {
+              "ar": "خير",
+              "he": "ח'ֵיר",
+              "fr": "bien"
+            }
+          ]
+        },
+        {
+          "id": "u1l3_10",
+          "ar": "تصبحي على خير",
+          "ar_tts": "تِصْبَحِي عَلى خِير",
+          "he": "תִצְבַּחִי עַלַא ח'ֵיר",
+          "lat": "tiṣbaḥi ʕala khēr",
+          "fr": "Bonne nuit (à une femme)",
+          "gender": "f",
+          "speaker": null,
+          "pair": "u1l3_09",
+          "hebrew_link": "Le ־ִי final du féminin, c'est le même qu'en hébreu : תִּכְתְּבִי.",
+          "tokens": [
+            {
+              "ar": "تصبحي",
+              "he": "תִצְבַּחִי",
+              "fr": "tu te réveilles (f)"
+            },
+            {
+              "ar": "على",
+              "he": "עַלַא",
+              "fr": "sur"
+            },
+            {
+              "ar": "خير",
+              "he": "ח'ֵיר",
+              "fr": "bien"
+            }
+          ]
+        }
+      ],
+      "grammar_note": {
+        "title_fr": "Les formules à réponse fixe",
+        "body_fr": "L'arabe parlé est plein de formules qui ont **une réponse attendue**. Les connaître te fait tout de suite paraître naturel :\n\n| On te dit | Tu réponds |\n|---|---|\n| צַבַּאח אִלְ-ח'ֵיר | צַבַּאח אִנְ-נוּר |\n| מַסַא אִלְ-ח'ֵיר | מַסַא אִנְ-נוּר |\n| מַרְחַבָּא | אַהְלֵין |\n| יַעְטִיכּ אִלְ-עַאפְיֶה | אַלְלַה יְעַאפִיכּ |\n| שֻׁכְּרַן / יִסְלַמוּ | עַפְוַן |\n| תִצְבַּח עַלַא ח'ֵיר | וְאִנְתֶ מִן אַהְלוֹ |\n\nRemarque aussi le **־ִיכּ / ־ַכּ** de יַעְטִיכּ et יְעַאפִיכּ : c'est encore « toi », collé à la fin du mot.",
+        "after_item": "u1l3_07"
+      },
+      "dialogue": {
+        "title_fr": "En descendant du taxi",
+        "lines": [
+          {
+            "id": "u1l3_d1",
+            "speaker": "A",
+            "voice": "m",
+            "ar": "يعطيك العافية!",
+            "ar_tts": "يَعْطِيك اِلْعافْيِة!",
+            "he": "יַעְטִיכּ אִלְ-עַאפְיֶה!",
+            "lat": "yaʕṭīk il-ʕāfye!",
+            "fr": "Merci, bon courage !"
+          },
+          {
+            "id": "u1l3_d2",
+            "speaker": "B",
+            "voice": "m",
+            "ar": "الله يعافيك.",
+            "ar_tts": "اَللّه يْعافِيك.",
+            "he": "אַלְלַה יְעַאפִיכּ.",
+            "lat": "alla yʕāfīk.",
+            "fr": "Merci à toi."
+          },
+          {
+            "id": "u1l3_d3",
+            "speaker": "A",
+            "voice": "m",
+            "ar": "يسلمو. مع السلامة!",
+            "ar_tts": "يِسْلَمُو. مَعِ اِسّلامِة!",
+            "he": "יִסְלַמוּ. מַע אִסְּ-סַלַאמֶה!",
+            "lat": "yislamu. maʕ is-salāme!",
+            "fr": "Merci. Au revoir !"
+          },
+          {
+            "id": "u1l3_d4",
+            "speaker": "B",
+            "voice": "m",
+            "ar": "مع السلامة.",
+            "ar_tts": "مَعِ اِسّلامِة.",
+            "he": "מַע אִסְּ-סַלַאמֶה.",
+            "lat": "maʕ is-salāme.",
+            "fr": "Au revoir."
+          }
+        ]
+      },
+      "exercises": {
+        "build": [
+          {
+            "fr": "Bonne nuit (à une femme)",
+            "answer_tokens": [
+              "تصبحي",
+              "على",
+              "خير"
+            ],
+            "extra_tokens": [
+              "تصبح",
+              "مع"
+            ]
+          },
+          {
+            "fr": "Allez, salut !",
+            "answer_tokens": [
+              "يلا",
+              "باي"
+            ],
+            "extra_tokens": [
+              "عفوا"
+            ]
+          }
+        ]
+      },
+      "shadowing": [
+        "u1l3_01",
+        "u1l3_06",
+        "u1l3_07",
+        "u1l3_09"
+      ],
+      "suggest_alphabet_group": 3
+    }
+  ]
+}

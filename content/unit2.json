@@ -1,0 +1,531 @@
+{
+  "unit": 2,
+  "title_fr": "Se présenter",
+  "title_ar": "مين إنت؟",
+  "title_he": "מִין אִנְתֶ?",
+  "description_fr": "Dire ton nom, d'où tu viens, où tu habites et ce que tu fais, et survivre quand tu ne comprends pas.",
+  "lessons": [
+    {
+      "id": "u2l1",
+      "title_fr": "Moi, toi : comment tu t'appelles ?",
+      "goal_fr": "Les pronoms je / tu / il / elle, demander le nom de quelqu'un et dire le tien.",
+      "items": [
+        {
+          "id": "u2l1_01",
+          "ar": "أنا",
+          "ar_tts": "أَنا",
+          "he": "אַנַא",
+          "lat": "ana",
+          "fr": "Je / Moi",
+          "gender": null,
+          "speaker": null,
+          "hebrew_link": "אַנַא ↔ אֲנִי : presque le même mot.",
+          "tokens": [{"ar": "أنا", "he": "אַנַא", "fr": "je / moi"}]
+        },
+        {
+          "id": "u2l1_02",
+          "ar": "إنت",
+          "ar_tts": "إِنْتِه",
+          "he": "אִנְתֶ",
+          "lat": "inte",
+          "fr": "Tu / Toi (à un homme)",
+          "gender": "m",
+          "speaker": null,
+          "pair": "u2l1_03",
+          "hebrew_link": "אִנְתֶ ↔ אַתָּה. Le נ qui a disparu en hébreu se voit encore en arabe (et dans le ּ de אַתָּה).",
+          "tokens": [{"ar": "إنت", "he": "אִנְתֶ", "fr": "toi (m)"}]
+        },
+        {
+          "id": "u2l1_03",
+          "ar": "إنتِ",
+          "ar_tts": "إِنْتِي",
+          "he": "אִנְתִי",
+          "lat": "inti",
+          "fr": "Tu / Toi (à une femme)",
+          "gender": "f",
+          "speaker": null,
+          "pair": "u2l1_02",
+          "hebrew_link": "אִנְתִי ↔ אַתְּ (en hébreu biblique : אַתִּי).",
+          "tokens": [{"ar": "إنتِ", "he": "אִנְתִי", "fr": "toi (f)"}]
+        },
+        {
+          "id": "u2l1_04",
+          "ar": "هو",
+          "ar_tts": "هُوِّه",
+          "he": "הֻוֶּ",
+          "lat": "huwwe",
+          "fr": "Il / Lui",
+          "gender": null,
+          "speaker": null,
+          "hebrew_link": "הֻוֶּ ↔ הוּא.",
+          "tokens": [{"ar": "هو", "he": "הֻוֶּ", "fr": "il"}]
+        },
+        {
+          "id": "u2l1_05",
+          "ar": "هي",
+          "ar_tts": "هِيِّه",
+          "he": "הִיֶּ",
+          "lat": "hiyye",
+          "fr": "Elle",
+          "gender": null,
+          "speaker": null,
+          "hebrew_link": "הִיֶּ ↔ הִיא.",
+          "tokens": [{"ar": "هي", "he": "הִיֶּ", "fr": "elle"}]
+        },
+        {
+          "id": "u2l1_06",
+          "ar": "شو اسمك؟",
+          "ar_tts": "شُو اِسْمَك؟",
+          "he": "שוּ אִסְמַכּ?",
+          "lat": "shū ismak?",
+          "fr": "Comment tu t'appelles ? (à un homme)",
+          "literal_fr": "quoi ton-nom ?",
+          "gender": "m",
+          "speaker": null,
+          "pair": "u2l1_07",
+          "hebrew_link": "אִסְם ↔ שֵׁם, et אִסְמַכּ ↔ שִׁמְךָ.",
+          "note_fr": "שוּ = « quoi ». C'est un des mots les plus utiles du dialecte.",
+          "tokens": [
+            {"ar": "شو", "he": "שוּ", "fr": "quoi"},
+            {"ar": "اسمك؟", "he": "אִסְמַכּ?", "fr": "ton nom (m)"}
+          ]
+        },
+        {
+          "id": "u2l1_07",
+          "ar": "شو اسمك؟",
+          "ar_tts": "شُو اِسْمِك؟",
+          "he": "שוּ אִסְמִכּ?",
+          "lat": "shū ismik?",
+          "fr": "Comment tu t'appelles ? (à une femme)",
+          "literal_fr": "quoi ton-nom ?",
+          "gender": "f",
+          "speaker": null,
+          "pair": "u2l1_06",
+          "hebrew_link": "אִסְמִכּ ↔ שְׁמֵךְ.",
+          "tokens": [
+            {"ar": "شو", "he": "שוּ", "fr": "quoi"},
+            {"ar": "اسمك؟", "he": "אִסְמִכּ?", "fr": "ton nom (f)"}
+          ]
+        },
+        {
+          "id": "u2l1_08",
+          "ar": "اسمي يوناس",
+          "ar_tts": "اِسْمِي يُوناس",
+          "he": "אִסְמִי יוֹנַאס",
+          "lat": "ismi yōnās",
+          "fr": "Je m'appelle Jonas",
+          "literal_fr": "mon-nom Jonas",
+          "gender": null,
+          "speaker": "m",
+          "hebrew_link": "אִסְמִי ↔ שְׁמִי : le ־ִי de « mon » est le même qu'en hébreu.",
+          "note_fr": "Pas de verbe : « mon nom Jonas », exactement comme שְׁמִי יוֹנָס.",
+          "tokens": [
+            {"ar": "اسمي", "he": "אִסְמִי", "fr": "mon nom"},
+            {"ar": "يوناس", "he": "יוֹנַאס", "fr": "Jonas"}
+          ]
+        },
+        {
+          "id": "u2l1_09",
+          "ar": "مين؟",
+          "ar_tts": "مِين؟",
+          "he": "מִין?",
+          "lat": "mīn?",
+          "fr": "Qui ?",
+          "gender": null,
+          "speaker": null,
+          "hebrew_link": "מִין ↔ מִי.",
+          "note_fr": "« מִין הֻוֶּ? » = c'est qui, lui ?",
+          "tokens": [{"ar": "مين؟", "he": "מִין?", "fr": "qui ?"}]
+        },
+        {
+          "id": "u2l1_10",
+          "ar": "تشرفنا",
+          "ar_tts": "تْشَرَّفْنا",
+          "he": "תְשַׁרַּפְנַא",
+          "lat": "tsharrafna",
+          "fr": "Enchanté(e)",
+          "literal_fr": "nous avons été honorés",
+          "gender": null,
+          "speaker": null,
+          "note_fr": "Même forme pour un homme et une femme. La réponse est la même : « תְשַׁרַּפְנַא ».",
+          "tokens": [{"ar": "تشرفنا", "he": "תְשַׁרַּפְנַא", "fr": "enchanté"}]
+        }
+      ],
+      "grammar_note": {
+        "title_fr": "Les pronoms, et pas de verbe « être »",
+        "body_fr": "| Arabe | Hébreu | Français |\n|---|---|---|\n| אַנַא | אֲנִי | je |\n| אִנְתֶ | אַתָּה | tu (m) |\n| אִנְתִי | אַתְּ | tu (f) |\n| הֻוֶּ | הוּא | il |\n| הִיֶּ | הִיא | elle |\n\nPlus tard : אִחְנַא (nous ↔ אֲנַחְנוּ), אִנְתוּ (vous), הֻמֶּ (ils ↔ הֵם).\n\n**Pas de verbe « être » au présent**, exactement comme en hébreu :\n- אַנַא יוֹנַאס = אֲנִי יוֹנָס = « je (suis) Jonas »\n\n**« Mon » = ־ִי** à la fin du mot, comme en hébreu : אִסְם → אִסְמִי (שֵׁם → שְׁמִי).",
+        "after_item": "u2l1_05"
+      },
+      "dialogue": {
+        "title_fr": "Première rencontre",
+        "lines": [
+          {"id": "u2l1_d1", "speaker": "A", "voice": "m", "ar": "مرحبا! شو اسمك؟", "ar_tts": "مَرْحَبا! شُو اِسْمَك؟", "he": "מַרְחַבָּא! שוּ אִסְמַכּ?", "lat": "marḥaba! shū ismak?", "fr": "Salut ! Comment tu t'appelles ?"},
+          {"id": "u2l1_d2", "speaker": "B", "voice": "m", "ar": "اسمي يوناس. وإنت؟", "ar_tts": "اِسْمِي يُوناس. وِإِنْتِه؟", "he": "אִסְמִי יוֹנַאס. וְאִנְתֶ?", "lat": "ismi yōnās. w-inte?", "fr": "Je m'appelle Jonas. Et toi ?"},
+          {"id": "u2l1_d3", "speaker": "A", "voice": "m", "ar": "أنا أحمد.", "ar_tts": "أَنا أَحْمَد.", "he": "אַנַא אַחְמַד.", "lat": "ana aḥmad.", "fr": "Moi, c'est Ahmad."},
+          {"id": "u2l1_d4", "speaker": "B", "voice": "m", "ar": "تشرفنا!", "ar_tts": "تْشَرَّفْنا!", "he": "תְשַׁרַּפְנַא!", "lat": "tsharrafna!", "fr": "Enchanté !"},
+          {"id": "u2l1_d5", "speaker": "A", "voice": "m", "ar": "تشرفنا.", "ar_tts": "تْشَرَّفْنا.", "he": "תְשַׁרַּפְנַא.", "lat": "tsharrafna.", "fr": "Enchanté."}
+        ]
+      },
+      "exercises": {
+        "build": [
+          {"fr": "Je m'appelle Jonas. Et toi ? (à un homme)", "answer_tokens": ["اسمي", "يوناس", "وإنت؟"], "extra_tokens": ["أنا", "وإنتِ؟"]},
+          {"fr": "Salut ! Comment tu t'appelles ? (à une femme)", "answer_tokens": ["مرحبا", "شو", "اسمك؟"], "answer_he": "מַרְחַבָּא שוּ אִסְמִכּ?", "extra_tokens": ["مين؟", "هي"]}
+        ]
+      },
+      "shadowing": ["u2l1_06", "u2l1_08", "u2l1_10"],
+      "suggest_alphabet_group": null
+    },
+    {
+      "id": "u2l2",
+      "title_fr": "D'où tu viens, où tu habites",
+      "goal_fr": "Demander et dire d'où on vient et où on habite.",
+      "items": [
+        {
+          "id": "u2l2_01",
+          "ar": "من وين إنت؟",
+          "ar_tts": "مِن وِين إِنْتِه؟",
+          "he": "מִן וֵין אִנְתֶ?",
+          "lat": "min wēn inte?",
+          "fr": "Tu viens d'où ? (à un homme)",
+          "literal_fr": "de où toi ?",
+          "gender": "m",
+          "speaker": null,
+          "pair": "u2l2_02",
+          "hebrew_link": "מִן = « de », comme dans l'hébreu soutenu מִן הָעִיר.",
+          "note_fr": "וֵין = « où ».",
+          "tokens": [
+            {"ar": "من", "he": "מִן", "fr": "de"},
+            {"ar": "وين", "he": "וֵין", "fr": "où"},
+            {"ar": "إنت؟", "he": "אִנְתֶ?", "fr": "toi (m)"}
+          ]
+        },
+        {
+          "id": "u2l2_02",
+          "ar": "من وين إنتِ؟",
+          "ar_tts": "مِن وِين إِنْتِي؟",
+          "he": "מִן וֵין אִנְתִי?",
+          "lat": "min wēn inti?",
+          "fr": "Tu viens d'où ? (à une femme)",
+          "gender": "f",
+          "speaker": null,
+          "pair": "u2l2_01",
+          "tokens": [
+            {"ar": "من", "he": "מִן", "fr": "de"},
+            {"ar": "وين", "he": "וֵין", "fr": "où"},
+            {"ar": "إنتِ؟", "he": "אִנְתִי?", "fr": "toi (f)"}
+          ]
+        },
+        {
+          "id": "u2l2_03",
+          "ar": "أنا من فرنسا",
+          "ar_tts": "أَنا مِن فَرَنْسا",
+          "he": "אַנַא מִן פַרַנְסַא",
+          "lat": "ana min faransa",
+          "fr": "Je viens de France",
+          "literal_fr": "moi de France",
+          "gender": null,
+          "speaker": null,
+          "note_fr": "Exemple : remplace par ton pays ou ta ville. Toujours sans verbe : « moi de France ».",
+          "tokens": [
+            {"ar": "أنا", "he": "אַנַא", "fr": "moi"},
+            {"ar": "من", "he": "מִן", "fr": "de"},
+            {"ar": "فرنسا", "he": "פַרַנְסַא", "fr": "France"}
+          ]
+        },
+        {
+          "id": "u2l2_04",
+          "ar": "ساكن في القدس",
+          "ar_tts": "ساكِن فِي اِلْقُدْس",
+          "he": "סַאכֵּן פִי אִלְ-קֻדְס",
+          "lat": "sāken fi l-ʔuds",
+          "fr": "J'habite à Jérusalem (dit par un homme)",
+          "gender": null,
+          "speaker": "m",
+          "pair": "u2l2_05",
+          "hebrew_link": "סַאכֵּן ↔ שָׁכֵן / לִשְׁכֹּן (racine ש-כ-נ). Et אִלְ-קֻדְס ↔ קֹדֶשׁ, קָדוֹשׁ : « la sainte ».",
+          "note_fr": "Le ק de קֻדְס se prononce en général comme un coup de glotte en ville : « il-ʔuds ». פִי = « dans, à », comme ב־.",
+          "tokens": [
+            {"ar": "ساكن", "he": "סַאכֵּן", "fr": "habitant (m)"},
+            {"ar": "في", "he": "פִי", "fr": "à / dans"},
+            {"ar": "القدس", "he": "אִלְ-קֻדְס", "fr": "Jérusalem"}
+          ]
+        },
+        {
+          "id": "u2l2_05",
+          "ar": "ساكنة في القدس",
+          "ar_tts": "ساكْنِة فِي اِلْقُدْس",
+          "he": "סַאכְּנֶה פִי אִלְ-קֻדְס",
+          "lat": "sākne fi l-ʔuds",
+          "fr": "J'habite à Jérusalem (dit par une femme)",
+          "gender": null,
+          "speaker": "f",
+          "pair": "u2l2_04",
+          "hebrew_link": "סַאכֵּן → סַאכְּנֶה, comme שׁוֹכֵן → שׁוֹכֶנֶת.",
+          "tokens": [
+            {"ar": "ساكنة", "he": "סַאכְּנֶה", "fr": "habitante (f)"},
+            {"ar": "في", "he": "פִי", "fr": "à / dans"},
+            {"ar": "القدس", "he": "אִלְ-קֻדְס", "fr": "Jérusalem"}
+          ]
+        },
+        {
+          "id": "u2l2_06",
+          "ar": "وين ساكن؟",
+          "ar_tts": "وِين ساكِن؟",
+          "he": "וֵין סַאכֵּן?",
+          "lat": "wēn sāken?",
+          "fr": "Tu habites où ? (à un homme)",
+          "gender": "m",
+          "speaker": null,
+          "pair": "u2l2_07",
+          "note_fr": "Pas besoin de « tu » : la forme suffit, et le contexte fait le reste.",
+          "tokens": [
+            {"ar": "وين", "he": "וֵין", "fr": "où"},
+            {"ar": "ساكن؟", "he": "סַאכֵּן?", "fr": "habitant (m)"}
+          ]
+        },
+        {
+          "id": "u2l2_07",
+          "ar": "وين ساكنة؟",
+          "ar_tts": "وِين ساكْنِة؟",
+          "he": "וֵין סַאכְּנֶה?",
+          "lat": "wēn sākne?",
+          "fr": "Tu habites où ? (à une femme)",
+          "gender": "f",
+          "speaker": null,
+          "pair": "u2l2_06",
+          "tokens": [
+            {"ar": "وين", "he": "וֵין", "fr": "où"},
+            {"ar": "ساكنة؟", "he": "סַאכְּנֶה?", "fr": "habitante (f)"}
+          ]
+        },
+        {
+          "id": "u2l2_08",
+          "ar": "بس",
+          "ar_tts": "بَسّ",
+          "he": "בַּס",
+          "lat": "bass",
+          "fr": "Mais / Seulement / Ça suffit",
+          "gender": null,
+          "speaker": null,
+          "note_fr": "Un petit mot à tout faire : « mais » au milieu d'une phrase, « juste / seulement », et seul, « stop, ça suffit ! ».",
+          "tokens": [{"ar": "بس", "he": "בַּס", "fr": "mais"}]
+        }
+      ],
+      "grammar_note": {
+        "title_fr": "« J'habite » = « (je suis) habitant »",
+        "body_fr": "Pour dire « j'habite », l'arabe utilise un **participe**, exactement comme le בֵּינוֹנִי de l'hébreu (אֲנִי גָּר / אֲנִי גָּרָה) :\n\n- **סַאכֵּן** = habitant (homme) → אַנַא סַאכֵּן = j'habite\n- **סַאכְּנֶה** = habitante (femme) → אַנַא סַאכְּנֶה = j'habite\n\nIl ne change pas selon la personne, seulement selon le genre (et le pluriel, plus tard) :\n- אַנַא סַאכֵּן / אִנְתֶ סַאכֵּן / הֻוֶּ סַאכֵּן\n\nEt **פִי** = « dans / à », comme ב־.",
+        "after_item": "u2l2_05"
+      },
+      "dialogue": {
+        "title_fr": "À la fac",
+        "lines": [
+          {"id": "u2l2_d1", "speaker": "A", "voice": "f", "ar": "من وين إنت؟", "ar_tts": "مِن وِين إِنْتِه؟", "he": "מִן וֵין אִנְתֶ?", "lat": "min wēn inte?", "fr": "Tu viens d'où ?"},
+          {"id": "u2l2_d2", "speaker": "B", "voice": "m", "ar": "أنا من فرنسا، بس ساكن في القدس.", "ar_tts": "أَنا مِن فَرَنْسا، بَسّ ساكِن فِي اِلْقُدْس.", "he": "אַנַא מִן פַרַנְסַא, בַּס סַאכֵּן פִי אִלְ-קֻדְס.", "lat": "ana min faransa, bass sāken fi l-ʔuds.", "fr": "Je viens de France, mais j'habite à Jérusalem."},
+          {"id": "u2l2_d3", "speaker": "A", "voice": "f", "ar": "آه، تمام!", "ar_tts": "آه، تَمام!", "he": "אַאה, תַּמַאם!", "lat": "āh, tamām!", "fr": "Ah, super !"},
+          {"id": "u2l2_d4", "speaker": "B", "voice": "m", "ar": "وإنتِ؟ وين ساكنة؟", "ar_tts": "وِإِنْتِي؟ وِين ساكْنِة؟", "he": "וְאִנְתִי? וֵין סַאכְּנֶה?", "lat": "w-inti? wēn sākne?", "fr": "Et toi ? Tu habites où ?"},
+          {"id": "u2l2_d5", "speaker": "A", "voice": "f", "ar": "أنا ساكنة في حيفا.", "ar_tts": "أَنا ساكْنِة فِي حِيفا.", "he": "אַנַא סַאכְּנֶה פִי חֵיפַא.", "lat": "ana sākne fi ḥēfa.", "fr": "J'habite à Haïfa."}
+        ]
+      },
+      "exercises": {
+        "build": [
+          {"fr": "Je viens de France, mais j'habite à Jérusalem (homme)", "answer_tokens": ["أنا", "من", "فرنسا", "بس", "ساكن", "في", "القدس"], "extra_tokens": ["ساكنة", "وين"]},
+          {"fr": "Tu habites où ? (à une femme)", "answer_tokens": ["وين", "ساكنة؟"], "extra_tokens": ["ساكن؟", "من"]}
+        ]
+      },
+      "shadowing": ["u2l2_01", "u2l2_04", "u2l2_06"],
+      "suggest_alphabet_group": null
+    },
+    {
+      "id": "u2l3",
+      "title_fr": "Tes études, et survivre quand tu ne comprends pas",
+      "goal_fr": "Dire que tu es étudiant en ingénierie, que tu parles un peu arabe, et faire répéter ou ralentir.",
+      "items": [
+        {
+          "id": "u2l3_01",
+          "ar": "أنا طالب",
+          "ar_tts": "أَنا طالِب",
+          "he": "אַנַא טַאלֵבּ",
+          "lat": "ana ṭāleb",
+          "fr": "Je suis étudiant",
+          "gender": null,
+          "speaker": "m",
+          "pair": "u2l3_02",
+          "note_fr": "ט = ط, un t emphatique (la langue plus en arrière). La racine ط-ل-ب veut dire « demander, chercher » : l'étudiant, c'est « celui qui cherche (le savoir) ».",
+          "tokens": [
+            {"ar": "أنا", "he": "אַנַא", "fr": "je"},
+            {"ar": "طالب", "he": "טַאלֵבּ", "fr": "étudiant"}
+          ]
+        },
+        {
+          "id": "u2l3_02",
+          "ar": "أنا طالبة",
+          "ar_tts": "أَنا طالْبِة",
+          "he": "אַנַא טַאלְבֶּה",
+          "lat": "ana ṭālbe",
+          "fr": "Je suis étudiante",
+          "gender": null,
+          "speaker": "f",
+          "pair": "u2l3_01",
+          "tokens": [
+            {"ar": "أنا", "he": "אַנַא", "fr": "je"},
+            {"ar": "طالبة", "he": "טַאלְבֶּה", "fr": "étudiante"}
+          ]
+        },
+        {
+          "id": "u2l3_03",
+          "ar": "بدرس هندسة",
+          "ar_tts": "بَدْرُس هَنْدَسِة",
+          "he": "בַּדְרֻס הַנְדַסֶה",
+          "lat": "badrus handase",
+          "fr": "J'étudie l'ingénierie",
+          "gender": null,
+          "speaker": null,
+          "hebrew_link": "Deux cadeaux d'un coup ! בַּדְרֻס : racine ד-ר-ס ↔ ד-ר-ש (מִדְרָשׁ, דְּרָשָׁה ; d'ailleurs מַדְרַסָה = école). Et הַנְדַסֶה = הַנְדָּסָה : l'hébreu a pris ce mot à l'arabe.",
+          "note_fr": "Le בּ־ au début = présent (« je ») : on le verra en détail plus tard.",
+          "tokens": [
+            {"ar": "بدرس", "he": "בַּדְרֻס", "fr": "j'étudie"},
+            {"ar": "هندسة", "he": "הַנְדַסֶה", "fr": "ingénierie"}
+          ]
+        },
+        {
+          "id": "u2l3_04",
+          "ar": "بتحكي عربي؟",
+          "ar_tts": "بْتِحْكِي عَرَبِي؟",
+          "he": "בְּתִחְכִּי עַרַבִּי?",
+          "lat": "btiḥki ʕarabi?",
+          "fr": "Tu parles arabe ?",
+          "gender": null,
+          "speaker": null,
+          "note_fr": "Ici, la même forme marche pour un homme et pour une femme. C'est une exception sympa : profites-en.",
+          "tokens": [
+            {"ar": "بتحكي", "he": "בְּתִחְכִּי", "fr": "tu parles"},
+            {"ar": "عربي؟", "he": "עַרַבִּי?", "fr": "arabe"}
+          ]
+        },
+        {
+          "id": "u2l3_05",
+          "ar": "بحكي عربي شوي",
+          "ar_tts": "بَحْكِي عَرَبِي شْوَيّ",
+          "he": "בַּחְכִּי עַרַבִּי שְוַי",
+          "lat": "baḥki ʕarabi shway",
+          "fr": "Je parle un peu arabe",
+          "gender": null,
+          "speaker": null,
+          "note_fr": "שְוַי = « un peu ». בַּחְכִּי (je parle) / בְּתִחְכִּי (tu parles) : compare les débuts.",
+          "tokens": [
+            {"ar": "بحكي", "he": "בַּחְכִּי", "fr": "je parle"},
+            {"ar": "عربي", "he": "עַרַבִּי", "fr": "arabe"},
+            {"ar": "شوي", "he": "שְוַי", "fr": "un peu"}
+          ]
+        },
+        {
+          "id": "u2l3_06",
+          "ar": "مش فاهم",
+          "ar_tts": "مِش فاهِم",
+          "he": "מִש פַאהֵם",
+          "lat": "mish fāhem",
+          "fr": "Je ne comprends pas (dit par un homme)",
+          "gender": null,
+          "speaker": "m",
+          "pair": "u2l3_07",
+          "note_fr": "LA phrase de survie. מִש = « pas », devant un adjectif ou un participe.",
+          "tokens": [
+            {"ar": "مش", "he": "מִש", "fr": "pas"},
+            {"ar": "فاهم", "he": "פַאהֵם", "fr": "comprenant (m)"}
+          ]
+        },
+        {
+          "id": "u2l3_07",
+          "ar": "مش فاهمة",
+          "ar_tts": "مِش فاهْمِة",
+          "he": "מִש פַאהְמֶה",
+          "lat": "mish fāhme",
+          "fr": "Je ne comprends pas (dit par une femme)",
+          "gender": null,
+          "speaker": "f",
+          "pair": "u2l3_06",
+          "tokens": [
+            {"ar": "مش", "he": "מִש", "fr": "pas"},
+            {"ar": "فاهمة", "he": "פַאהְמֶה", "fr": "comprenant (f)"}
+          ]
+        },
+        {
+          "id": "u2l3_08",
+          "ar": "كمان مرة",
+          "ar_tts": "كَمان مَرَّة",
+          "he": "כַּמַאן מַרַּה",
+          "lat": "kamān marra",
+          "fr": "Encore une fois",
+          "literal_fr": "encore une-fois",
+          "gender": null,
+          "speaker": null,
+          "note_fr": "כַּמַאן veut aussi dire « aussi » : אַנַא כַּמַאן = moi aussi.",
+          "tokens": [
+            {"ar": "كمان", "he": "כַּמַאן", "fr": "encore / aussi"},
+            {"ar": "مرة", "he": "מַרַּה", "fr": "une fois"}
+          ]
+        },
+        {
+          "id": "u2l3_09",
+          "ar": "شوي شوي",
+          "ar_tts": "شْوَيّ شْوَيّ",
+          "he": "שְוַי שְוַי",
+          "lat": "shway shway",
+          "fr": "Doucement / Petit à petit",
+          "gender": null,
+          "speaker": null,
+          "note_fr": "Parfait pour demander à quelqu'un de parler moins vite. Et c'est aussi ta devise pour apprendre l'arabe.",
+          "tokens": [
+            {"ar": "شوي", "he": "שְוַי", "fr": "un peu"},
+            {"ar": "شوي", "he": "שְוַי", "fr": "un peu"}
+          ]
+        },
+        {
+          "id": "u2l3_10",
+          "ar": "كيف بتقول ... بالعربي؟",
+          "ar_tts": "كِيف بِتْقُول ... بِالْعَرَبِي؟",
+          "he": "כִּיף בִּתְקוּל ... בִּלְ-עַרַבִּי?",
+          "lat": "kīf bitʔūl ... bil-ʕarabi?",
+          "fr": "Comment on dit … en arabe ?",
+          "literal_fr": "comment tu-dis … en-l'arabe ?",
+          "gender": null,
+          "speaker": null,
+          "hebrew_link": "בִּתְקוּל : racine ק-ו-ל = « dire ». C'est la même que קוֹל (la voix) !",
+          "note_fr": "Ta phrase magique pour apprendre de nouveaux mots avec des vrais gens. Le ק se prononce souvent comme un coup de glotte : « bitʔūl ».",
+          "tokens": [
+            {"ar": "كيف", "he": "כִּיף", "fr": "comment"},
+            {"ar": "بتقول", "he": "בִּתְקוּל", "fr": "tu dis"},
+            {"ar": "...", "he": "...", "fr": "…"},
+            {"ar": "بالعربي؟", "he": "בִּלְ-עַרַבִּי?", "fr": "en arabe"}
+          ]
+        }
+      ],
+      "grammar_note": {
+        "title_fr": "Dire « pas » avec מִש, et le présent en ב־",
+        "body_fr": "**מִש = « pas »**, devant un adjectif, un participe ou un nom, comme לֹא :\n- מִש פַאהֵם = je ne comprends pas (« pas comprenant »)\n- מִש מְנִיח = pas bien\n\n(Pour les verbes, on utilise un autre mot, מַא. On le verra dans une prochaine unité.)\n\n**Le présent en ב־** : la plupart des verbes au présent commencent par **ב־** :\n- **בַּ**חְכִּי = je parle\n- **בְּתִ**חְכִּי = tu parles\n- **בַּ**דְרֻס = j'étudie\n\nPour l'instant, apprends-les comme des blocs. La conjugaison complète arrive à l'unité 6.",
+        "after_item": "u2l3_07"
+      },
+      "dialogue": {
+        "title_fr": "Tu parles arabe ?",
+        "lines": [
+          {"id": "u2l3_d1", "speaker": "A", "voice": "f", "ar": "إنت طالب؟", "ar_tts": "إِنْتِه طالِب؟", "he": "אִנְתֶ טַאלֵבּ?", "lat": "inte ṭāleb?", "fr": "Tu es étudiant ?"},
+          {"id": "u2l3_d2", "speaker": "B", "voice": "m", "ar": "آه، أنا طالب. بدرس هندسة.", "ar_tts": "آه، أَنا طالِب. بَدْرُس هَنْدَسِة.", "he": "אַאה, אַנַא טַאלֵבּ. בַּדְרֻס הַנְדַסֶה.", "lat": "āh, ana ṭāleb. badrus handase.", "fr": "Oui, je suis étudiant. J'étudie l'ingénierie."},
+          {"id": "u2l3_d3", "speaker": "A", "voice": "f", "ar": "بتحكي عربي؟", "ar_tts": "بْتِحْكِي عَرَبِي؟", "he": "בְּתִחְכִּי עַרַבִּי?", "lat": "btiḥki ʕarabi?", "fr": "Tu parles arabe ?"},
+          {"id": "u2l3_d4", "speaker": "B", "voice": "m", "ar": "شوي شوي... بحكي عربي شوي.", "ar_tts": "شْوَيّ شْوَيّ... بَحْكِي عَرَبِي شْوَيّ.", "he": "שְוַי שְוַי... בַּחְכִּי עַרַבִּי שְוַי.", "lat": "shway shway... baḥki ʕarabi shway.", "fr": "Petit à petit… je parle un peu arabe."},
+          {"id": "u2l3_d5", "speaker": "A", "voice": "f", "ar": "بتحكي منيح!", "ar_tts": "بْتِحْكِي مْنِيح!", "he": "בְּתִחְכִּי מְנִיח!", "lat": "btiḥki mnīḥ!", "fr": "Tu parles bien !"},
+          {"id": "u2l3_d6", "speaker": "B", "voice": "m", "ar": "مش فاهم... كمان مرة، لو سمحتِ.", "ar_tts": "مِش فاهِم... كَمان مَرَّة، لَو سَمَحْتِي.", "he": "מִש פַאהֵם... כַּמַאן מַרַּה, לַוְ סַמַחְתִי.", "lat": "mish fāhem... kamān marra, law samaḥti.", "fr": "Je ne comprends pas… Encore une fois, s'il te plaît."},
+          {"id": "u2l3_d7", "speaker": "A", "voice": "f", "ar": "بتحكي... منيح!", "ar_tts": "بْتِحْكِي... مْنِيح!", "he": "בְּתִחְכִּי... מְנִיח!", "lat": "btiḥki... mnīḥ!", "fr": "Tu parles… bien !"},
+          {"id": "u2l3_d8", "speaker": "B", "voice": "m", "ar": "آه! يسلمو!", "ar_tts": "آه! يِسْلَمُو!", "he": "אַאה! יִסְלַמוּ!", "lat": "āh! yislamu!", "fr": "Ah ! Merci !"}
+        ]
+      },
+      "exercises": {
+        "build": [
+          {"fr": "Je ne comprends pas. Encore une fois, s'il te plaît (homme qui parle à une femme)", "answer_tokens": ["مش", "فاهم", "كمان", "مرة", "لو", "سمحتِ"], "extra_tokens": ["فاهمة", "سمحت"]},
+          {"fr": "Je parle un peu arabe", "answer_tokens": ["بحكي", "عربي", "شوي"], "extra_tokens": ["بتحكي", "مش"]}
+        ]
+      },
+      "shadowing": ["u2l3_03", "u2l3_05", "u2l3_06", "u2l3_08", "u2l3_10"],
+      "suggest_alphabet_group": null
+    }
+  ]
+}

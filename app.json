@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "appli-arabe",
+    "name": "Arabe parlé",
     "slug": "appli-arabe",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true
     },
@@ -19,7 +19,25 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "name": "Arabe parlé",
+      "shortName": "Arabe",
+      "lang": "fr",
+      "themeColor": "#5B6B2F",
+      "backgroundColor": "#FAF6EC"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-audio",
+      "expo-font"
+    ],
+    "scheme": "appliarabe",
+    "experiments": {
+      "baseUrl": "/appli-arabe"
+    },
+    "splash": {
+      "backgroundColor": "#FAF6EC"
     }
   }
 }
